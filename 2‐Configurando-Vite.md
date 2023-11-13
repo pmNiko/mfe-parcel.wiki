@@ -43,3 +43,25 @@ export default defineConfig({
 
 
 ```
+
+***
+
+Algunas menciones:
+* name: representa el nombre con el cual llamaremos a nuesto módulo federado.
+* filename: representa el endpoint final para encontrar el chunck en la url.
+* exposes: es el objeto de exposición de módulos 
+<br/>
+ nombre del módulo | ubicación dentro del proyecto 
+
+"./Todos"           | "./src/components/Todos" 
+
+
+
+
+
+
+
+
+
+
+

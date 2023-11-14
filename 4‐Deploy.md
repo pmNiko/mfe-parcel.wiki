@@ -39,7 +39,7 @@ Por último se debe declarar el módulo en el archivo de configuración de vite-
 
 declare module "mfConceptRemoteAppTest/*";
 ```
-
+De lo contrario TS nos acusará un error al consumir el parcel.
 
 
 

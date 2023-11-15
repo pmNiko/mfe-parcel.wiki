@@ -17,9 +17,11 @@ En el directorio /components tenemos las carpetas que contienen:
 ***
 
 Todos los componentes deben ser functional components exportados por default. 
-En el componente Todo tenemos dos botones uno que genera un error no manejado, esto es a proposito 
-para que sea el shell quien lo maneje en caso de producirse un error de render.
-Y un boton que solicita datos a una api pública.
+En el componente Todo tenemos dos botones uno que genera un error que debe ser manejado en el App Shell.
+Y un boton que solicita datos a una api pública de tareas.
+
+Por último tenemos una sección con dos botones, los cuales emiten un evento. Estos eventos esperan ser escuchados por el App Shell 
+con un eventListener para exponer una manera de comunicar datos entre ambas aplicaciones.
 
 ***
 

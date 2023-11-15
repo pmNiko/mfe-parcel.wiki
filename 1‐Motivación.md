@@ -60,4 +60,6 @@ function App() {
 export default App;
 ```
 
+Esta seria una estrategia para compartir estados entre modulos federados.
+
 

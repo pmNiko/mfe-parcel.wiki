@@ -24,6 +24,40 @@ Por último tenemos una sección con dos botones, los cuales emiten un evento. E
 con un eventListener para exponer una manera de comunicar datos entre ambas aplicaciones.
 
 ***
+Ejemplo para capturar los eventos desde el App Shell:
 
-Esto es suficiente para tener una app funcional. 
-Ahora solo nos resta configurar vite para exponer nuestro parcel.
+
+```
+function App() {
+  useEffect(() => {
+    const handleAddToCart = (detail: any) => {
+      console.log(detail.detail);
+    };
+    window.addEventListener("ADD_TO_CART_TEST", handleAddToCart);
+
+    return () => {
+      window.removeEventListener("ADD_TO_CART_TEST", handleAddToCart);
+    };
+  }, []);
+
+  useEffect(() => {
+    const handleTestEvent = (detail: any) => {
+      console.log(detail.detail);
+    };
+    window.addEventListener("EVENT_TEST", handleTestEvent);
+
+    return () => {
+      window.removeEventListener("EVENT_TEST", handleTestEvent);
+    };
+  }, []);
+
+   return  (
+    .....
+   );
+
+ }
+
+export default App;
+```
+
+

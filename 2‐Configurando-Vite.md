@@ -52,7 +52,7 @@ Algunas menciones:
 <br/>
  nombre del módulo | ubicación dentro del proyecto 
 
-"./Todos"           | "./src/components/Todos" 
+"./ParcelTest"           | "./src/pages/ParcelTest" 
 
 
 

@@ -17,7 +17,7 @@
   - Esto genera un build de la app y lo sirve en el puerto 5001 de manera estricta.
   - Para consumir este parcel se puede lograr mediante la url: "http://localhost:5001/assets/parcel.js"
   - Ejemplo de config en vite.config.js
-    - remotes: { mfConceptRemoteAppTest: "http://localhost:5001/assets/remoteEntry.js" }
+    - remotes: { "mf-parcel": "http://localhost:5001/assets/parcel.js" }
 
 ***
 
@@ -70,7 +70,7 @@ Por último se debe declarar el módulo en el archivo de configuración de vite-
 ```
 /// <reference types="vite/client" />
 
-declare module "mfConceptRemoteAppTest/*";
+declare module "mf-parcel/*";
 ```
 De lo contrario TS nos acusará un error al consumir el parcel.
 

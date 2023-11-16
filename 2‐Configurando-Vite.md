@@ -14,20 +14,19 @@ Para federar los módulos vamos a usar el plugin de vite js:
 Configuremos el archivo vite.config.ts
 
 ```
-// vite.config.js
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import federation from "@originjs/vite-plugin-federation";
 
 export default defineConfig({
+  base: "./",
   plugins: [
     react(),
     federation({
-      name: "mfConceptRemoteAppTest",
-      filename: "remoteEntry.js",
+      name: "mf-parcel",
+      filename: "parcel.js",
       exposes: {
-        "./Todos": "./src/components/Todos",
-        "./CustomButton": "./src/components/CustomButton",
+        "./ParcelTest": "./src/pages/ParcelTest",
       },
       shared: ["react", "react-dom"],
     }),

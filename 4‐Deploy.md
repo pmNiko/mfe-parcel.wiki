@@ -7,7 +7,7 @@
   - Despliegue la app en modo dev: $ yarn dev
   - Despliegue el proyecto: $ yarn deploy
   - Ahora para comprobar que se esta sirviendo el chunck ingrese a:
-    - http://localhost:5001/assets/remoteEntry.js
+    - http://localhost:5001/assets/parcel.js
     - el puerto esta expuesto de manera estricta.
 
 ***
@@ -15,7 +15,7 @@
 #### Deploy
   - Deploy del parcel: $ yarn deploy
   - Esto genera un build de la app y lo sirve en el puerto 5001 de manera estricta.
-  - Para consumir este parcel se puede lograr mediante la url: "http://localhost:5001/assets/remoteEntry.js"
+  - Para consumir este parcel se puede lograr mediante la url: "http://localhost:5001/assets/parcel.js"
   - Ejemplo de config en vite.config.js
     - remotes: { mfConceptRemoteAppTest: "http://localhost:5001/assets/remoteEntry.js" }
 
@@ -26,7 +26,7 @@
   - Esto genera un build de la app en la carpeta dist
   - Supongamos que este contenido lo servimos en un directorio de apache
     - public_html/parcelTest/ <---- .... ---->
-  - Para consumir este parcel se puede lograr mediante la url: "<[domain]><[parcelTest]>/assets/remoteEntry.js"
+  - Para consumir este parcel se puede lograr mediante la url: "<[domain]><[parcelTest]>/assets/parcel.js"
 
 
 ***

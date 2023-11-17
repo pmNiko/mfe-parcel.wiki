@@ -17,7 +17,7 @@
   - Esto genera un build de la app y lo sirve en el puerto 5001 de manera estricta.
   - Para consumir este parcel se puede lograr mediante la url: "http://localhost:5001/assets/parcel.js"
   - Ejemplo de config en vite.config.js
-    - remotes: { "mf-parcel": "http://localhost:5001/assets/parcel.js" }
+    - remotes: { "mfe-parcel": "http://localhost:5001/assets/parcel.js" }
 
 ***
 
@@ -39,12 +39,11 @@ import react from "@vitejs/plugin-react";
 import federation from "@originjs/vite-plugin-federation";
 
 export default defineConfig({
-  base: "./",    <---- Soluciona el error de busquedas de assets para el index.html
   plugins: [
     react(),
     federation({
-      name: "mfConceptRemoteAppTest",
-      filename: "remoteEntry.js",
+      name: "mfe-parcel",
+      filename: "parcel.js",
       exposes: {
         "./ParcelTest": "./src/pages/ParcelTest",
       },
@@ -58,6 +57,8 @@ export default defineConfig({
     minify: false,
     cssCodeSplit: false,
   },
+
+  base: "/",    <---- Soluciona el error de busquedas de assets para el index.html
 });
 ```
 
@@ -70,7 +71,7 @@ Por último se debe declarar el módulo en el archivo de configuración de vite-
 ```
 /// <reference types="vite/client" />
 
-declare module "mf-parcel/*";
+declare module "mfe-parcel/*";
 ```
 De lo contrario TS nos acusará un error al consumir el parcel.
 

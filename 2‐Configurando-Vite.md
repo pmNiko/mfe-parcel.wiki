@@ -19,11 +19,10 @@ import react from "@vitejs/plugin-react";
 import federation from "@originjs/vite-plugin-federation";
 
 export default defineConfig({
-  base: "./",
   plugins: [
     react(),
     federation({
-      name: "mf-parcel",
+      name: "mfe-parcel",
       filename: "parcel.js",
       exposes: {
         "./ParcelTest": "./src/pages/ParcelTest",
@@ -38,6 +37,7 @@ export default defineConfig({
     minify: false,
     cssCodeSplit: false,
   },
+  base: "/",
 });
 
 

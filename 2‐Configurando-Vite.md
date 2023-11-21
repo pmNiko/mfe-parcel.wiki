@@ -23,7 +23,7 @@ export default defineConfig({
     react(),
     federation({
       name: "mfe-parcel",
-      filename: "parcel.js",
+      filename: "mfe-parcel-entry.js",
       exposes: {
         "./ParcelTest": "./src/pages/ParcelTest",
       },

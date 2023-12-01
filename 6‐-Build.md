@@ -58,8 +58,12 @@ de lo contrario arrojará error de cors.
 
 ![.](https://github.com/pmNiko/mfe-parcel/blob/main/images/cors.png?raw=true)
 
+***
+
+[Link de la app](https://mfe-parcel.onrender.com/)
 
 
+[Link del recurso a consumir](https://mfe-parcel.onrender.com/assets/mfe-parcel-entry.js)
 
 
 

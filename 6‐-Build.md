@@ -65,7 +65,7 @@ de lo contrario arrojará error de cors.
 
 [Link del recurso a consumir](https://mfe-parcel.onrender.com/assets/mfe-parcel-entry.js)
 
-
+Este último será la url que usaremos como variable de entorno para consumir el módulo federado.
 
 
 
